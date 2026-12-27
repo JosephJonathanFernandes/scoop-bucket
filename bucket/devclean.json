@@ -1,0 +1,21 @@
+﻿{
+    "version": "1.2.0",
+    "description": "Filesystem-first storage auditor and transactional cleanup engine for developer workstations.",
+    "homepage": "https://github.com/JosephJonathanFernandes/DevClean",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/JosephJonathanFernandes/DevClean/releases/download/v1.2.0/devclean-1.2.0-win-x64.zip",
+            "hash": "90d54f9bf917b1e7e96b4128373725955bf65e789f6a0dd26c239827a98d1b50"
+        }
+    },
+    "bin": "devclean.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/JosephJonathanFernandes/DevClean/releases/download/v$version/devclean-$version-win-x64.zip"
+            }
+        }
+    }
+}
